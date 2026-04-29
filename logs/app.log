@@ -1,0 +1,238 @@
+2026-04-07 13:58:11,625 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 13:58:21,597 [INFO] Tạo khóa mới thành công (FP: 232B48A0F919D46B)
+2026-04-07 13:58:40,954 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 13:58:51,546 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 232B48A0F919D46B)
+2026-04-07 13:58:59,927 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 14:00:22,206 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: A8FB996142E0F447)
+2026-04-07 14:00:28,290 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260407_070028.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 1, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-07 14:25:01,582 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 14:25:05,475 [INFO] Tạo khóa mới thành công (FP: B21771939838EE33)
+2026-04-07 14:25:25,140 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: B21771939838EE33)
+2026-04-07 14:25:33,825 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 14:25:42,098 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 6659E169B4E28D01)
+2026-04-07 14:25:56,830 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 14:26:03,106 [INFO] Tạo khóa mới thành công (FP: 21C00D1B637D0D7D)
+2026-04-07 14:26:27,864 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 14:26:32,407 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: A1BD3E6C102F2087)
+2026-04-07 14:26:39,596 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260407_072639.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 6, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 0, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-07 14:27:14,421 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 14:27:27,294 [INFO] Tạo khóa mới thành công (FP: 392E4FC94DC76530)
+2026-04-07 14:27:51,822 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: B47529F27F865F91)
+2026-04-07 14:28:30,888 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=0/6
+2026-04-07 14:28:34,596 [INFO] Tạo khóa mới thành công (FP: E279C204161F6D83)
+2026-04-07 14:29:02,198 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 14:29:07,001 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 3041C788A4099714)
+2026-04-07 14:29:11,189 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260407_072911.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 6, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 0, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-07 14:31:06,185 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 4F157FEA5B7336C5)
+2026-04-07 14:31:19,869 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Users.html -> signatures\Users.html.pqc_sig
+2026-04-07 14:31:24,545 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 3041C788A4099714)
+2026-04-07 14:33:10,317 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 14:33:13,716 [INFO] Tạo khóa mới thành công (FP: 2007B6B56F21CA01)
+2026-04-07 14:33:58,935 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 9E0E79F494209341)
+2026-04-07 14:34:16,818 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=0/6
+2026-04-07 14:34:21,255 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-07 14:34:24,576 [INFO] Tạo khóa mới thành công (FP: D5642DA9D17E0F99)
+2026-04-07 14:34:51,059 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 3E701A91D8247373)
+2026-04-07 14:35:02,713 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-07 14:35:08,560 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 6A06C711A801741A)
+2026-04-07 14:35:15,588 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260407_073515.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 0, 'chu_ky_khong_hop_le': 1, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-13 09:42:02,456 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-13 09:42:11,545 [INFO] Tạo khóa mới thành công (FP: F313C79B0CC2E7E5)
+2026-04-13 09:42:29,811 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: F313C79B0CC2E7E5)
+2026-04-13 09:42:49,770 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:42:56,845 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: F9F4AA8686F0BE2F)
+2026-04-13 09:43:30,611 [INFO] Tạo khóa mới thành công (FP: 4015C03E539AC4CF)
+2026-04-13 09:44:03,210 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: E16F8B2559FD670B)
+2026-04-13 09:44:09,452 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:44:18,419 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: D80B3D43BD01570B)
+2026-04-13 09:44:30,441 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-13 09:44:40,738 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-13 09:44:49,506 [INFO] Tạo khóa mới thành công (FP: 346DFCF350BA0461)
+2026-04-13 09:45:38,944 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 2C564DD7AA47E7EC)
+2026-04-13 09:45:43,768 [ERROR] Ký tệp thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\main_window.py", line 624, in sign_file
+    signature = CryptoEngine.sign_data(self.private_key, data)
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\core\crypto_engine.py", line 19, in sign_data
+    return ml_dsa_65.sign(private_key, data)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pqcrypto\sign\ml_dsa_65.py", line 27, in sign
+    raise ValueError(f"'secret_key' must be of length '{lib.PQCLEAN_MLDSA65_CLEAN_CRYPTO_SECRETKEYBYTES}'")
+ValueError: 'secret_key' must be of length '4032'
+2026-04-13 09:46:09,209 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: A8F31B757170C49D)
+2026-04-13 09:46:10,772 [ERROR] Ký tệp thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\main_window.py", line 624, in sign_file
+    signature = CryptoEngine.sign_data(self.private_key, data)
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\core\crypto_engine.py", line 19, in sign_data
+    return ml_dsa_65.sign(private_key, data)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pqcrypto\sign\ml_dsa_65.py", line 27, in sign
+    raise ValueError(f"'secret_key' must be of length '{lib.PQCLEAN_MLDSA65_CLEAN_CRYPTO_SECRETKEYBYTES}'")
+ValueError: 'secret_key' must be of length '4032'
+2026-04-13 09:46:33,711 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 35FD8E5A99C389AB)
+2026-04-13 09:46:36,069 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:46:44,106 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:46:53,127 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 61A5005A9C9CB656)
+2026-04-13 09:46:59,387 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-13 09:47:03,411 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-13 09:47:20,578 [INFO] Tạo khóa mới thành công (FP: 5D1930C76864BEFA)
+2026-04-13 09:47:45,521 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 5D1930C76864BEFA)
+2026-04-13 09:47:50,455 [INFO] Tạo khóa mới thành công (FP: B7FB77F105C411C8)
+2026-04-13 09:48:18,041 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: B7FB77F105C411C8)
+2026-04-13 09:48:25,421 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:49:58,000 [INFO] Tạo khóa mới thành công (FP: E84CD90FF6F4C38F)
+2026-04-13 09:50:02,202 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: E84CD90FF6F4C38F)
+2026-04-13 09:50:07,723 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:50:13,311 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 8B95DD3220540D70)
+2026-04-13 09:51:20,572 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-13 09:51:42,744 [WARNING] Xác minh thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-13 09:53:26,472 [INFO] Tạo khóa mới thành công (FP: D4D5B40C16AACCCA)
+2026-04-13 09:53:53,444 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 5E3727798C53E6E5)
+2026-04-13 09:53:59,483 [ERROR] Ký tệp thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\main_window.py", line 624, in sign_file
+    signature = CryptoEngine.sign_data(self.private_key, data)
+  File "C:\Users\Admin\Desktop\Thầy Mạnh\Source code\core\crypto_engine.py", line 19, in sign_data
+    return ml_dsa_65.sign(private_key, data)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\pqcrypto\sign\ml_dsa_65.py", line 27, in sign
+    raise ValueError(f"'secret_key' must be of length '{lib.PQCLEAN_MLDSA65_CLEAN_CRYPTO_SECRETKEYBYTES}'")
+ValueError: 'secret_key' must be of length '4032'
+2026-04-13 09:54:23,616 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 6F8CDC2DC55B7CDB)
+2026-04-13 09:54:25,075 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:54:30,493 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:54:37,058 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 4FA3B7E9CA01F0FD)
+2026-04-13 09:55:01,107 [INFO] Tạo khóa mới thành công (FP: C7ECD3691BE59696)
+2026-04-13 09:55:37,711 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 2862FB8C301B37E7)
+2026-04-13 09:55:42,525 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:55:48,621 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 09:55:52,770 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: B02226BDF9A13522)
+2026-04-13 09:56:02,206 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-13 09:56:07,848 [WARNING] Xác minh thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-13 10:15:52,029 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-13 10:15:55,817 [INFO] Tạo khóa mới thành công (FP: 9A7F5D13B7C3A5C6)
+2026-04-13 10:16:13,278 [INFO] Tạo khóa mới thành công (FP: F0EDF106573924E0)
+2026-04-13 10:16:30,729 [INFO] Tạo khóa mới thành công (FP: 8CA00ECD48059F8E)
+2026-04-13 10:17:09,746 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 78633C0CA5A9F973)
+2026-04-13 10:17:17,372 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-13 10:17:22,842 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 4FB1125835DF3728)
+2026-04-13 10:17:35,774 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-13 10:17:38,186 [WARNING] Xác minh thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-13 10:41:05,552 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-13 10:41:15,931 [INFO] Tạo khóa mới thành công (FP: 72E6057B3D9521FA)
+2026-04-13 10:41:19,608 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 72E6057B3D9521FA)
+2026-04-13 10:41:24,768 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 08:24:16,818 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:04:32,100 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:04:48,095 [INFO] Tạo khóa mới thành công (FP: 8A4F8F3906C51CEE)
+2026-04-14 10:05:59,813 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:06:13,023 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 8A4F8F3906C51CEE)
+2026-04-14 10:06:20,294 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:06:28,887 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 85F7BC6697759310)
+2026-04-14 10:06:37,565 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:06:40,755 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:22:44,680 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:29:44,598 [INFO] Tạo khóa mới thành công (FP: 3264776A47E66D5E)
+2026-04-14 10:29:48,249 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 3264776A47E66D5E)
+2026-04-14 10:29:54,655 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:29:59,514 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: B96A162ACDD1AB03)
+2026-04-14 10:33:16,285 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:33:17,218 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:33:38,032 [INFO] Tạo khóa mới thành công (FP: B97EBFD0B3F98C0D)
+2026-04-14 10:33:42,702 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: B97EBFD0B3F98C0D)
+2026-04-14 10:33:48,005 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:33:54,456 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: B6585B4FADC32244)
+2026-04-14 10:34:02,598 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:34:06,731 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:34:30,378 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:34:35,442 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:41:37,985 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:42:20,109 [INFO] Tạo khóa mới thành công (FP: 4880D3AC5876DAF8)
+2026-04-14 10:42:25,223 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 4880D3AC5876DAF8)
+2026-04-14 10:42:31,756 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:42:37,894 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 6CA412BCB175D0F1)
+2026-04-14 10:43:05,860 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:43:06,468 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:43:56,853 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:43:57,406 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:44:08,476 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:44:13,015 [INFO] Tạo khóa mới thành công (FP: 3B9E07B04C00221C)
+2026-04-14 10:44:21,772 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 3B9E07B04C00221C)
+2026-04-14 10:44:27,389 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:44:36,979 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 7699EB5131AE44F3)
+2026-04-14 10:45:38,245 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 10:45:39,358 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 10:48:39,621 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:48:42,451 [INFO] Tạo khóa mới thành công (FP: 42646202EB6D812C)
+2026-04-14 10:48:48,889 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 42646202EB6D812C)
+2026-04-14 10:49:02,078 [INFO] Ký tệp thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx -> signatures\DOCX.docx.pqc_sig
+2026-04-14 10:49:38,847 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: F7CBB6C5B082DE8D)
+2026-04-14 10:52:02,024 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/DOCX.docx.pqc_sig
+2026-04-14 10:52:02,437 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx
+2026-04-14 10:54:07,849 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:54:11,370 [INFO] Tạo khóa mới thành công (FP: F847A4FE2FE08F4E)
+2026-04-14 10:54:15,750 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: F847A4FE2FE08F4E)
+2026-04-14 10:54:21,655 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 10:54:43,283 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:54:46,215 [INFO] Tạo khóa mới thành công (FP: 25BBFB6028272E70)
+2026-04-14 10:54:56,276 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 25BBFB6028272E70)
+2026-04-14 10:55:38,194 [INFO] Ký tệp thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx -> signatures\DOCX.docx.pqc_sig
+2026-04-14 10:55:42,953 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: B55DDDB2B343CF2F)
+2026-04-14 10:56:37,996 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/DOCX.docx.pqc_sig
+2026-04-14 10:56:44,624 [WARNING] Xác minh thất bại: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx
+2026-04-14 10:56:51,612 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 10:56:55,291 [INFO] Tạo khóa mới thành công (FP: F4527A93002E9CA1)
+2026-04-14 10:57:30,670 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: F4527A93002E9CA1)
+2026-04-14 10:58:18,540 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-14 10:58:22,921 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: E1666219CCE1342B)
+2026-04-14 10:58:57,806 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260414_035857.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 1, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 1}
+2026-04-14 11:23:59,552 [INFO] Tạo khóa mới thành công (FP: 5BEB2386D778A7B9)
+2026-04-14 11:24:05,231 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 5BEB2386D778A7B9)
+2026-04-14 11:24:11,476 [INFO] Ký nhiều tệp: thành công 2/2, signatures_dir=signatures
+2026-04-14 11:24:21,860 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 0B1CD92D77C65CF7)
+2026-04-14 11:24:38,569 [INFO] Xác minh nhiều tệp: hợp lệ=2, không hợp lệ=0, thiếu chữ ký=0, lỗi=0, tổng=2
+2026-04-14 11:25:07,338 [INFO] Tạo khóa mới thành công (FP: A6CC9A266AD48484)
+2026-04-14 11:25:21,732 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: A6CC9A266AD48484)
+2026-04-14 11:25:28,225 [INFO] Ký nhiều tệp: thành công 2/2, signatures_dir=signatures
+2026-04-14 11:25:36,697 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 7C9C9D9630801124)
+2026-04-14 11:25:46,736 [INFO] Xác minh nhiều tệp: hợp lệ=1, không hợp lệ=0, thiếu chữ ký=1, lỗi=0, tổng=2
+2026-04-14 11:45:06,660 [INFO] Tạo khóa mới thành công (FP: 564A55FFCF7C0154)
+2026-04-14 11:45:11,124 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 564A55FFCF7C0154)
+2026-04-14 11:45:26,130 [INFO] Ký tệp thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx -> signatures\DOCX.docx.pqc_sig
+2026-04-14 11:45:31,107 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: D953017601BC7D80)
+2026-04-14 11:46:24,539 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/DOCX.docx.pqc_sig
+2026-04-14 11:46:31,862 [WARNING] Xác minh thất bại: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST/DOCX.docx
+2026-04-14 13:27:25,570 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-14 13:27:52,228 [INFO] Tạo khóa mới thành công (FP: B68B1CDFCE0A99D3)
+2026-04-14 13:29:44,969 [INFO] Tạo khóa mới thành công (FP: 8B6447E13AE6915A)
+2026-04-14 13:29:49,682 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 8B6447E13AE6915A)
+2026-04-14 13:30:22,174 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Untitled-1.txt -> signatures\Untitled-1.txt.pqc_sig
+2026-04-14 13:30:28,713 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: A82C4A56FF50DA6C)
+2026-04-14 13:30:44,552 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 13:31:50,458 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 13:32:17,416 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 13:33:56,352 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Untitled-1.txt.pqc_sig
+2026-04-14 13:34:47,626 [WARNING] Xác minh thất bại: C:/Users/Admin/Downloads/Untitled-1.txt
+2026-04-14 13:34:49,852 [INFO] Tạo khóa mới thành công (FP: 0CF9BE1CFB2B4708)
+2026-04-14 13:35:10,685 [INFO] Tạo khóa mới thành công (FP: 67AA51D41AE76C57)
+2026-04-14 13:35:25,728 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: 67AA51D41AE76C57)
+2026-04-14 13:35:33,482 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-14 13:36:16,058 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: F806490838052C1D)
+2026-04-14 13:36:45,150 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260414_063645.txt, summary={'tong_so_tep_du_lieu': 7, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 1, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 1, 'chu_ky_mo_coi': 0}
+2026-04-14 13:37:53,384 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260414_063753.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 1, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-23 18:15:41,007 [INFO] Loaded app background image: C:\Users\Admin\Desktop\Thầy Mạnh\Source code\ui\assets\app_background.png
+2026-04-23 18:16:50,873 [INFO] Tạo khóa mới thành công (FP: 996B71CC30788690)
+2026-04-23 18:18:15,804 [INFO] Tạo khóa mới thành công (FP: BA10A3C237B64FAB)
+2026-04-23 18:18:25,227 [INFO] Tải khóa bí mật thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/private_key.bin (FP: BA10A3C237B64FAB)
+2026-04-23 18:20:22,151 [INFO] Ký thư mục hoàn tất: folder=C:\Users\Admin\Desktop\Thầy Mạnh\Source code\TEST, signatures_dir=signatures, thành công=6/6
+2026-04-23 18:20:51,080 [INFO] Tải khóa công khai thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin (FP: 67791DEF18F457A3)
+2026-04-23 18:21:05,659 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260423_112105.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 6, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 0, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-23 18:22:24,902 [INFO] Xác minh thư mục hoàn tất: folder=C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST, report=signatures\pqc_verify_report_20260423_112224.txt, summary={'tong_so_tep_du_lieu': 6, 'hop_le': 5, 'thieu_chu_ky': 0, 'sai_toan_ven_du_lieu': 1, 'chu_ky_khong_hop_le': 0, 'loi_xu_ly': 0, 'chu_ky_mo_coi': 0}
+2026-04-23 18:23:19,392 [INFO] Ký tệp thành công: C:/Users/Admin/Downloads/Thong_Bao.doc -> signatures\Thong_Bao.doc.pqc_sig
+2026-04-23 18:23:41,634 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Thong_Bao.doc.pqc_sig
+2026-04-23 18:24:38,744 [INFO] Xác minh thành công: C:/Users/Admin/Downloads/Thong_Bao.doc
+2026-04-23 18:24:45,550 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Thong_Bao.doc
+2026-04-23 18:25:51,322 [WARNING] Xác minh thất bại do hash không khớp: C:/Users/Admin/Downloads/Thong_Bao.doc
+2026-04-23 18:26:17,551 [INFO] Tải chữ ký thành công: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/signatures/Thong_Bao.doc.pqc_sig
+2026-04-23 18:29:22,170 [WARNING] Xác minh thất bại: C:/Users/Admin/Downloads/Thong_Bao.doc

@@ -1,0 +1,69 @@
+BAO CAO XAC MINH THU MUC - PQC FILE SIGNER
+========================================================================
+Thoi gian tao (UTC): 2026-04-23T11:22:24Z
+Thu muc dich: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/TEST
+
+THONG TIN XAC MINH
+------------------------------------------------------------------------
+Thuat toan: ml_dsa_65
+Phien ban pqcrypto: 0.4.0
+Public key path: C:/Users/Admin/Desktop/Thầy Mạnh/Source code/keys/public_key.bin
+Public key fingerprint: 67791DEF18F457A3
+
+TONG QUAN KET QUA
+------------------------------------------------------------------------
+Tong tep du lieu: 6
+Hop le: 5
+Thieu chu ky: 0
+Sai toan ven du lieu: 1
+Chu ky khong hop le: 0
+Loi xu ly: 0
+Chu ky mo coi: 0
+
+CAC VAN DE NGUOI XAC THUC CAN QUAN TAM
+------------------------------------------------------------------------
+- [Sai toàn vẹn dữ liệu] EXCEL.xlsx -> tệp hiện tại đã khác lúc ký
+
+CHI TIET TUNG TEP
+------------------------------------------------------------------------
+- Tệp: DOCX.docx
+  Trạng thái: HOP_LE
+  Chi tiết: Chữ ký hợp lệ.
+  Chữ ký: DOCX.docx.pqc_sig
+  SHA-256 tệp: a72b749c03f4a12b38e85299cf7271a0793d08f7b6642ceaee5eeb7a02e717dc
+  SHA-256 blob chữ ký: 8ff3e76f0a645912bdeb7011acccd1efee2fc6ce02c3025961b6e897edb59108
+
+- Tệp: EXCEL.xlsx
+  Trạng thái: SAI_TOAN_VEN_DU_LIEU
+  Chi tiết: Hash tệp hiện tại không khớp hash trong metadata chữ ký.
+  Chữ ký: EXCEL.xlsx.pqc_sig
+  SHA-256 tệp: 037f27fe358de1274eb53746d802778b091622f705a4ecccc4c09963bdc7dced
+  SHA-256 blob chữ ký: a73d5ae0331375c52cb9134fa2c30fd7044aec239e8497089240587ca325bc3d
+
+- Tệp: HTML.html
+  Trạng thái: HOP_LE
+  Chi tiết: Chữ ký hợp lệ.
+  Chữ ký: HTML.html.pqc_sig
+  SHA-256 tệp: be0213f29b4c2b06e2adc9aff6090e8eb63cb2dd741e872398f6279a785cb3d3
+  SHA-256 blob chữ ký: 5310d974e807e3a82a5e2416eb7ade25a9f830cf7339f0307a95221c62358bd2
+
+- Tệp: MP4.mp4
+  Trạng thái: HOP_LE
+  Chi tiết: Chữ ký hợp lệ.
+  Chữ ký: MP4.mp4.pqc_sig
+  SHA-256 tệp: 6f92e2b7db28710c5d2ddffa3b001ee77c6ad854ce0ac1f1968a3598b485727f
+  SHA-256 blob chữ ký: f737f4de3bb460edfbb4ec084e78b4105d3800bad261982629dc90fc6b2dc7e7
+
+- Tệp: PDF.pdf
+  Trạng thái: HOP_LE
+  Chi tiết: Chữ ký hợp lệ.
+  Chữ ký: PDF.pdf.pqc_sig
+  SHA-256 tệp: 708112bac1b9a2bad7149f906cf6bf6188e3cfdfe085e8e4a8c970c896d7b632
+  SHA-256 blob chữ ký: 84ec1465db835e118feae9255647db84068d1e48d330b7be2cbded05c2b509e8
+
+- Tệp: PNG.png
+  Trạng thái: HOP_LE
+  Chi tiết: Chữ ký hợp lệ.
+  Chữ ký: PNG.png.pqc_sig
+  SHA-256 tệp: 6afb81df53c33bb6a065ab69ffbfbaaeded136846db473911392deaba9e5549b
+  SHA-256 blob chữ ký: ecf2448cbf42e0c70251ab2487d4270e1a65f806c3a4d17bc4d02fba9e4aae08

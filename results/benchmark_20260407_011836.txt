@@ -1,0 +1,54 @@
+BAO CAO DO LUONG HIEU NANG ML-DSA-65 — PQC-FileSigner
+========================================================================
+Thoi gian do (UTC): 2026-04-07T01:18:36Z
+He dieu hanh: Windows 10.0.26200
+Kien truc CPU: AMD64
+Python: 3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]
+pqcrypto version: 0.4.0
+Thuat toan: ML-DSA-65
+So vong lap: 3
+
+1. KICH THUOC KHOA
+------------------------------------------------------------------------
+  Khoa cong khai (Public Key):      1952 bytes
+  Khoa bi mat  (Private Key):       4032 bytes
+
+2. SINH KHOA (Key Generation)
+------------------------------------------------------------------------
+  Trung binh (avg): 0.7527 ms
+  Nhanh nhat (min): 0.2690 ms
+  Cham nhat  (max): 1.6717 ms
+  Do lech chuan  :  0.7963 ms
+
+3. KY SO (Signing) — theo kich thuoc du lieu
+------------------------------------------------------------------------
+  [1 KB]
+    Kich thuoc du lieu :       1024 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 0.5858 ms  Min: 0.5463 ms  Max: 0.6134 ms  Stdev: 0.0351 ms
+
+  [1 MB]
+    Kich thuoc du lieu :    1048576 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 5.1824 ms  Min: 4.8999 ms  Max: 5.4259 ms  Stdev: 0.2652 ms
+
+  [1 GB]
+    Kich thuoc du lieu : 1073741824 bytes
+    Kich thuoc chu ky  :       3309 bytes
+    Avg: 5457.0049 ms  Min: 5296.3914 ms  Max: 5595.9261 ms  Stdev: 150.9410 ms
+
+4. XAC THUC (Verification) — theo kich thuoc du lieu
+------------------------------------------------------------------------
+  [1 KB]
+    Avg: 0.1880 ms  Min: 0.1675 ms  Max: 0.2273 ms  Stdev: 0.0340 ms
+
+  [1 MB]
+    Avg: 4.6408 ms  Min: 4.5258 ms  Max: 4.7656 ms  Stdev: 0.1202 ms
+
+  [1 GB]
+    Avg: 5292.6545 ms  Min: 5017.1222 ms  Max: 5477.5372 ms  Stdev: 243.2252 ms
+
+========================================================================
+Từ đó có thể thấy, thuật toán ML-DSA-65 có khả năng ký tệp ở kích thước lớn với thời gian 
+chấp nhận được, từ đó chứng tỏ hệ thống hoàn toàn khả thi để triển khai trong thực tế.
+
